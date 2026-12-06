@@ -14,8 +14,8 @@ The steps below follow the numbering of the Project2 folders.
 
 | Folder | Workflow step | Result / status |
 |---|---|---|
-| `01_receptor` | Prepare SaDHFR structure (2W9G) with NADPH | ✓ 1,605-atom receptor (1,550 protein + 55 NADPH); 86 waters removed; Lys158 rebuilt |
-| `02_reference_ligand` | Prepare crystal reference ligand (trimethoprim) | ✓ 21 heavy atoms, no altloc; docking input 40 atoms, charge +1 (N1 protonated) |
+| `01_receptor` | Prepare SaDHFR structure (2W9G) with NADPH | ✓ 1,605-atom receptor (1,550 protein + 55 NADPH), 86 waters removed, Lys158 rebuilt |
+| `02_reference_ligand` | Prepare crystal reference ligand (trimethoprim) | ✓ 21 heavy atoms |
 | `03_Self-Dock & LigRMSD` | Self-docking validation (LigRMSD) | Best pose here was pose 10 as it passed ≤ 2.0 Å criterion and having 1.94 Å at rank 10, score −6.70 kcal/mol (used as the score cutoff in step 11) |
 | `04_known_actives` | Collect known SaDHFR active compounds | ✓ 161 records processed; 69 actives retained |
 | `05_decoys` | Generate DeepCoy decoys | ✓ 3,150 decoys |
