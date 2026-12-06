@@ -1,0 +1,35 @@
+REMARK VINA RESULT:    -4.885      0.000      0.000
+REMARK INTER + INTRA:          -6.564
+REMARK INTER:                  -6.313
+REMARK INTRA:                  -0.251
+REMARK UNBOUND:                -0.251
+REMARK SMILES CCN(CCCl)[NH+]=C(Cl)NOCl
+REMARK SMILES IDX 3 1 2 2 1 3 4 4 5 5 6 6 7 7 8 8 10 9 9 11 11 13 12 14
+REMARK H PARENT 7 10 10 12
+ROOT
+ATOM      1  N   UNL     1      -3.865 -33.131   6.573  1.00  0.00    -0.249 NA
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1      -5.137 -33.631   5.991  1.00  0.00    +0.155 C 
+ATOM      3  C   UNL     1      -5.896 -34.526   6.963  1.00  0.00    +0.031 C 
+ENDBRANCH   1   2
+BRANCH   1   4
+ATOM      4  C   UNL     1      -3.736 -31.674   6.317  1.00  0.00    +0.175 C 
+BRANCH   4   5
+ATOM      5  C   UNL     1      -5.020 -31.107   5.706  1.00  0.00    +0.134 C 
+ATOM      6 Cl   UNL     1      -4.636 -29.779   4.592  1.00  0.00    -0.125 Cl
+ENDBRANCH   4   5
+ENDBRANCH   1   4
+BRANCH   1   7
+ATOM      7  N   UNL     1      -3.832 -33.396   7.954  1.00  0.00    -0.162 N 
+ATOM      8  C   UNL     1      -2.659 -33.597   8.562  1.00  0.00    +0.395 C 
+ATOM      9  N   UNL     1      -2.503 -33.853   9.842  1.00  0.00    -0.098 N 
+ATOM     10  H   UNL     1      -4.672 -33.400   8.529  1.00  0.00    +0.341 HD
+ATOM     11 Cl   UNL     1      -1.184 -33.523   7.708  1.00  0.00    +0.013 Cl
+ATOM     12  H   UNL     1      -1.594 -33.993  10.265  1.00  0.00    +0.353 HD
+BRANCH   9  13
+ATOM     13  O   UNL     1      -3.614 -33.938  10.638  1.00  0.00    -0.081 OA
+ATOM     14 Cl   UNL     1      -4.105 -35.538  10.777  1.00  0.00    +0.116 Cl
+ENDBRANCH   9  13
+ENDBRANCH   1   7
+TORSDOF 5

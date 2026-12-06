@@ -1,0 +1,38 @@
+{
+  "source_pdb": "01_receptor/2W9G_original.pdb",
+  "residue": "TOP A1160",
+  "hetatm_lines": 21,
+  "altloc_chars": [
+    " "
+  ],
+  "altloc_disorder": false,
+  "template_smiles": "COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC",
+  "reference": {
+    "file": "TOP_2W9G_ref.sdf",
+    "atoms": 21,
+    "heavy": 21,
+    "formula": "C14H18N4O3",
+    "formal_charge": 0,
+    "smiles": "COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC",
+    "matches_template": true
+  },
+  "docking_input": {
+    "file": "TOP_2W9G_dock.sdf",
+    "atoms": 40,
+    "heavy": 21,
+    "hydrogens": 19,
+    "formula": "C14H19N4O3+",
+    "formal_charge": 1,
+    "protonated_atom": "N1",
+    "smiles": "COc1cc(Cc2c[nH+]c(N)nc2N)cc(OC)c1OC",
+    "max_heavy_atom_shift_A": 0.0
+  },
+  "checks": {
+    "reference_has_21_heavy_atoms": true,
+    "reference_formula_correct": true,
+    "reference_has_no_hydrogens": true,
+    "docking_formula_correct": true,
+    "docking_charge_is_plus_one": true,
+    "heavy_atoms_unmoved": true
+  }
+}

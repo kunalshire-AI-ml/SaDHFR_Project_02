@@ -1,0 +1,77 @@
+REMARK SMILES CCCN(CCC(=O)NCC(C)(O)CC(=N)C[NH3+])C(=O)Cc1cnc2[n-]c(=O)[n-]c(=O)c2n1
+REMARK SMILES IDX 7 1 8 2 9 3 6 5 5 6 4 7 3 8 2 9 1 10 19 11 20 12 21 13 22 14
+REMARK SMILES IDX 23 15 33 16 24 17 32 18 25 19 30 20 26 21 29 22 31 23 27 24
+REMARK SMILES IDX 28 25 10 26 11 27 12 28 13 29 14 31 15 32 16 33 17 35 18 36
+REMARK H PARENT 9 4 13 30 16 34 18 37 18 38 18 39
+ROOT
+ATOM      1  C   UNL     1       1.473  -2.302  -0.406  1.00  0.00    +0.221 C 
+ATOM      2  O   UNL     1       2.298  -2.753   0.388  1.00  0.00    -0.275 OA
+ATOM      3  N   UNL     1       1.596  -1.064  -0.976  1.00  0.00    -0.353 N 
+ATOM      4  H   UNL     1       0.837  -0.719  -1.584  1.00  0.00    +0.163 HD
+ENDROOT
+BRANCH   1   5
+ATOM      5  C   UNL     1       0.287  -3.107  -0.889  1.00  0.00    +0.121 C 
+BRANCH   5   6
+ATOM      6  C   UNL     1      -0.622  -3.578   0.246  1.00  0.00    +0.129 C 
+BRANCH   6   7
+ATOM      7  N   UNL     1      -1.730  -2.652   0.521  1.00  0.00    -0.342 N 
+BRANCH   7   8
+ATOM      8  C   UNL     1      -2.837  -2.627  -0.451  1.00  0.00    +0.119 C 
+BRANCH   8   9
+ATOM      9  C   UNL     1      -3.824  -3.783  -0.255  1.00  0.00    +0.018 C 
+ATOM     10  C   UNL     1      -4.573  -3.718   1.067  1.00  0.00    +0.006 C 
+ENDBRANCH   8   9
+ENDBRANCH   7   8
+BRANCH   7  11
+ATOM     11  C   UNL     1      -1.582  -1.749   1.573  1.00  0.00    +0.228 C 
+ATOM     12  O   UNL     1      -0.678  -1.865   2.409  1.00  0.00    -0.274 OA
+BRANCH  11  13
+ATOM     13  C   UNL     1      -2.566  -0.599   1.716  1.00  0.00    +0.155 C 
+BRANCH  13  14
+ATOM     14  C   UNL     1      -2.171   0.590   0.888  1.00  0.00    +0.040 A 
+ATOM     15  C   UNL     1      -2.363   1.887   1.360  1.00  0.00    -0.037 A 
+ATOM     16  N   UNL     1      -1.661   0.366  -0.342  1.00  0.00    -0.252 NA
+ATOM     17  N   UNL     1      -2.036   2.994   0.651  1.00  0.00    -0.518 NA
+ATOM     18  C   UNL     1      -1.358   1.480  -1.057  1.00  0.00    +0.087 A 
+ATOM     19  C   UNL     1      -1.541   2.766  -0.592  1.00  0.00    -0.094 A 
+ATOM     20  C   UNL     1      -0.584   1.348  -2.303  1.00  0.00    +0.166 C 
+ATOM     21  N   UNL     1      -1.150   3.850  -1.275  1.00  0.00    -0.487 NA
+ATOM     22  N   UNL     1      -0.207   2.472  -2.919  1.00  0.00    -0.443 NA
+ATOM     23  O   UNL     1      -0.240   0.217  -2.656  1.00  0.00    -0.299 OA
+ATOM     24  C   UNL     1      -0.443   3.692  -2.409  1.00  0.00    +0.099 C 
+ATOM     25  O   UNL     1       0.183   4.656  -2.851  1.00  0.00    -0.313 OA
+ENDBRANCH  13  14
+ENDBRANCH  11  13
+ENDBRANCH   7  11
+ENDBRANCH   6   7
+ENDBRANCH   5   6
+ENDBRANCH   1   5
+BRANCH   3  26
+ATOM     26  C   UNL     1       2.757  -0.201  -0.836  1.00  0.00    +0.151 C 
+BRANCH  26  27
+ATOM     27  C   UNL     1       2.991   0.381   0.587  1.00  0.00    +0.085 C 
+ATOM     28  C   UNL     1       1.691   0.806   1.273  1.00  0.00    +0.044 C 
+BRANCH  27  29
+ATOM     29  O   UNL     1       3.585  -0.624   1.433  1.00  0.00    -0.388 OA
+ATOM     30  H   UNL     1       3.103  -1.465   1.250  1.00  0.00    +0.211 HD
+ENDBRANCH  27  29
+BRANCH  27  31
+ATOM     31  C   UNL     1       4.026   1.527   0.566  1.00  0.00    +0.093 C 
+BRANCH  31  32
+ATOM     32  C   UNL     1       3.706   2.678  -0.368  1.00  0.00    +0.066 C 
+ATOM     33  N   UNL     1       4.275   2.713  -1.533  1.00  0.00    -0.304 NA
+ATOM     34  H   UNL     1       3.958   3.506  -2.106  1.00  0.00    +0.187 HD
+BRANCH  32  35
+ATOM     35  C   UNL     1       2.723   3.745   0.083  1.00  0.00    +0.310 C 
+BRANCH  35  36
+ATOM     36  N   UNL     1       1.599   3.821  -0.823  1.00  0.00    -0.353 N 
+ATOM     37  H   UNL     1       1.619   4.434  -1.665  1.00  0.00    +0.344 HD
+ATOM     38  H   UNL     1       0.679   4.103  -0.420  1.00  0.00    +0.344 HD
+ATOM     39  H   UNL     1       1.326   2.926  -1.274  1.00  0.00    +0.344 HD
+ENDBRANCH  35  36
+ENDBRANCH  32  35
+ENDBRANCH  31  32
+ENDBRANCH  27  31
+ENDBRANCH  26  27
+ENDBRANCH   3  26
+TORSDOF 15

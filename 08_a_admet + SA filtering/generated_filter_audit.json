@@ -1,0 +1,52 @@
+{
+  "gates": [
+    "lipinski_violations <= 1",
+    "QED >= 0.4",
+    "tpsa <= 140",
+    "AMES <= 0.5",
+    "Bioavailability_Ma >= 0.5",
+    "Carcinogens_Lagunin <= 0.5",
+    "HIA_Hou >= 0.5"
+  ],
+  "sa_cut": 4.5,
+  "advisory_only": [
+    "DILI",
+    "DILI_drugbank_approved_percentile"
+  ],
+  "known_actives_retained": [
+    61,
+    69
+  ],
+  "stage1_admet": {
+    "input": 27783,
+    "passed": 20879,
+    "rejected_by_gate": {
+      "lipinski_violations <= 1": 1351,
+      "QED >= 0.4": 5030,
+      "tpsa <= 140": 2738,
+      "AMES <= 0.5": 2380,
+      "Bioavailability_Ma >= 0.5": 201,
+      "Carcinogens_Lagunin <= 0.5": 43,
+      "HIA_Hou >= 0.5": 317
+    }
+  },
+  "stage2_sa": {
+    "input": 20879,
+    "rejected": 10,
+    "passed": 20869
+  },
+  "exact_diaminopyrimidine_final": 17824,
+  "seeds_represented_final": 66,
+  "advisory_stats": {
+    "DILI": {
+      "min": 0.037015595,
+      "median": 0.8960331,
+      "max": 0.996678
+    },
+    "DILI_drugbank_approved_percentile": {
+      "min": 7.627416520210897,
+      "median": 82.39015817223199,
+      "max": 99.402460456942
+    }
+  }
+}

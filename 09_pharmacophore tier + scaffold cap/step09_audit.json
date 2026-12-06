@@ -1,0 +1,44 @@
+{
+  "step_input": 20731,
+  "step_output": 5893,
+  "sub_step_09_1_pharmacophore_tier": {
+    "input": 20731,
+    "kept_tiers": [
+      1,
+      2
+    ],
+    "tier_counts": {
+      "1": 17814,
+      "2": 2484,
+      "3": 433
+    },
+    "kept": 20298,
+    "dropped": 433
+  },
+  "sub_step_09_2_scaffold_cap": {
+    "input": 20298,
+    "cap": 5,
+    "selection": "MaxMin LazyBitVectorPick, Morgan r=2 2048-bit, seed 42",
+    "distinct_scaffolds": 2902,
+    "scaffolds_at_or_below_cap": 2559,
+    "scaffolds_hitting_cap": 343,
+    "largest_scaffold": 2062,
+    "unparseable_smiles": 0,
+    "kept": 5893,
+    "dropped": 14405
+  },
+  "total_dropped": 14838,
+  "verification": {
+    "reconstructed_survivors": 5893,
+    "recorded_survivors": 5893,
+    "gen_ids_identical": true,
+    "scaffold_strings_identical": 5893
+  },
+  "files": [
+    "Input_step_09.csv",
+    "Pharmacophore_tier/step09_after_tier_20298.csv",
+    "Scaffold_tier/step09_scaffold_table.csv",
+    "step09_dropped_14838.csv"
+  ],
+  "survivor_set": "10_docking/round1_dock_set.csv"
+}

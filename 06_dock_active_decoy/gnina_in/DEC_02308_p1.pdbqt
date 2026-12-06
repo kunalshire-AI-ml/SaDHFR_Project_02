@@ -1,0 +1,40 @@
+REMARK VINA RESULT:    -5.029      0.000      0.000
+REMARK INTER + INTRA:          -6.084
+REMARK INTER:                  -6.205
+REMARK INTRA:                   0.120
+REMARK UNBOUND:                 0.120
+REMARK SMILES CC(C)(O)C(C)(C)[NH+]=C(Cl)NON
+REMARK SMILES IDX 8 1 9 2 10 3 11 4 5 7 6 8 7 9 2 10 1 11 3 12 4 13 12 15
+REMARK SMILES IDX 13 16
+REMARK H PARENT 8 5 11 6 4 14 13 17 13 18
+ROOT
+ATOM      1  N   UNL     1      -3.748 -34.598  10.721  1.00  0.00    -0.254 N 
+ATOM      2  C   UNL     1      -3.284 -34.119   9.574  1.00  0.00    +0.373 C 
+ATOM      3 Cl   UNL     1      -4.167 -34.201   8.123  1.00  0.00    +0.011 Cl
+ATOM      4  N   UNL     1      -2.103 -33.519   9.539  1.00  0.00    -0.100 N 
+ATOM      5  H   UNL     1      -3.130 -34.481  11.512  1.00  0.00    +0.306 HD
+ATOM      6  H   UNL     1      -1.495 -33.408  10.331  1.00  0.00    +0.353 HD
+ENDROOT
+BRANCH   1   7
+ATOM      7  C   UNL     1      -4.995 -35.383  11.057  1.00  0.00    +0.127 C 
+ATOM      8  C   UNL     1      -6.177 -34.957  10.173  1.00  0.00    +0.064 C 
+ATOM      9  C   UNL     1      -5.356 -34.960  12.501  1.00  0.00    +0.064 C 
+BRANCH   7  10
+ATOM     10  C   UNL     1      -4.659 -36.927  10.963  1.00  0.00    +0.101 C 
+ATOM     11  C   UNL     1      -5.457 -37.772  11.968  1.00  0.00    +0.047 C 
+ATOM     12  C   UNL     1      -4.866 -37.498   9.552  1.00  0.00    +0.047 C 
+BRANCH  10  13
+ATOM     13  O   UNL     1      -3.276 -37.109  11.310  1.00  0.00    -0.386 OA
+ATOM     14  H   UNL     1      -3.151 -36.845  12.242  1.00  0.00    +0.211 HD
+ENDBRANCH  10  13
+ENDBRANCH   7  10
+ENDBRANCH   1   7
+BRANCH   4  15
+ATOM     15  O   UNL     1      -1.663 -33.031   8.339  1.00  0.00    -0.106 OA
+BRANCH  15  16
+ATOM     16  N   UNL     1      -0.736 -33.927   7.723  1.00  0.00    -0.170 NA
+ATOM     17  H   UNL     1      -1.293 -34.606   7.211  1.00  0.00    +0.156 HD
+ATOM     18  H   UNL     1      -0.189 -34.340   8.472  1.00  0.00    +0.156 HD
+ENDBRANCH  15  16
+ENDBRANCH   4  15
+TORSDOF 5

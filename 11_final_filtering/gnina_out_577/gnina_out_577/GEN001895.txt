@@ -1,0 +1,22 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3.3 master:6fe1ce2   Built Jun 30 2026.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+Commandline: ./gnina -r 2W9G_protonated.pdbqt -l gnina_in_577/GEN001895.pdbqt --score_only --seed 42
+## Name gauss(o=0,_w=0.5,_c=8) gauss(o=3,_w=2,_c=8) repulsion(o=0,_c=8) hydrophobic(g=0.5,_b=1.5,_c=8) non_dir_h_bond(g=-0.7,_b=0,_c=8) num_tors_div
+Affinity: -9.80379 (kcal/mol)
+CNNscore: 0.87089 
+CNNaffinity: 8.32976
+CNNvariance: 0.21046
+Intramolecular energy: -1.94736
+Term values, before weighting:
+##  116.98493 1617.68408 4.23126 85.77670 3.16612 0.00000

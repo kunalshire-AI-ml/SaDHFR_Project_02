@@ -1,0 +1,40 @@
+REMARK SMILES CCCC(C)=C(Cl)C(Cl)(N=NCC)[NH2+]N=NC
+REMARK SMILES IDX 4 1 5 2 6 3 7 4 3 5 2 6 1 7 8 8 9 9 10 10 11 11 12 12 13 13
+REMARK SMILES IDX 14 14 15 17 16 18 17 19
+REMARK H PARENT 14 15 14 16
+ROOT
+ATOM      1  C   UNL     1       1.897  -0.729  -0.282  1.00  0.00    -0.049 C 
+ATOM      2  C   UNL     1       1.798  -2.217  -0.540  1.00  0.00    +0.041 C 
+ATOM      3  C   UNL     1       0.868   0.145  -0.444  1.00  0.00    +0.122 C 
+ATOM      4 Cl   UNL     1       1.089   1.805   0.119  1.00  0.00    -0.078 Cl
+ENDROOT
+BRANCH   1   5
+ATOM      5  C   UNL     1       3.291  -0.323   0.192  1.00  0.00    +0.032 C 
+BRANCH   5   6
+ATOM      6  C   UNL     1       3.460  -0.475   1.706  1.00  0.00    +0.001 C 
+ATOM      7  C   UNL     1       4.852  -0.055   2.152  1.00  0.00    +0.004 C 
+ENDBRANCH   5   6
+ENDBRANCH   1   5
+BRANCH   3   8
+ATOM      8  C   UNL     1      -0.555  -0.122  -0.967  1.00  0.00    +0.347 C 
+ATOM      9 Cl   UNL     1      -0.578  -1.180  -2.419  1.00  0.00    -0.018 Cl
+BRANCH   8  10
+ATOM     10  N   UNL     1      -1.296  -0.825   0.107  1.00  0.00    -0.104 NA
+ATOM     11  N   UNL     1      -2.516  -0.546   0.172  1.00  0.00    -0.187 NA
+BRANCH  11  12
+ATOM     12  C   UNL     1      -3.196  -1.315   1.231  1.00  0.00    +0.164 C 
+ATOM     13  C   UNL     1      -4.660  -0.919   1.249  1.00  0.00    +0.031 C 
+ENDBRANCH  11  12
+ENDBRANCH   8  10
+BRANCH   8  14
+ATOM     14  N   UNL     1      -1.292   1.101  -1.419  1.00  0.00    -0.158 N 
+ATOM     15  H   UNL     1      -2.225   0.752  -1.648  1.00  0.00    +0.384 HD
+ATOM     16  H   UNL     1      -1.348   1.707  -0.599  1.00  0.00    +0.384 HD
+BRANCH  14  17
+ATOM     17  N   UNL     1      -0.740   1.804  -2.518  1.00  0.00    +0.023 NA
+ATOM     18  N   UNL     1      -1.306   2.828  -2.945  1.00  0.00    -0.143 NA
+ATOM     19  C   UNL     1      -2.541   3.337  -2.350  1.00  0.00    +0.204 C 
+ENDBRANCH  14  17
+ENDBRANCH   8  14
+ENDBRANCH   3   8
+TORSDOF 7
